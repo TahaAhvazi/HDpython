@@ -1,4 +1,4 @@
 # Inital file for learning gitHub 
 
 def printName(name):
-    print(name)
+    print(welcome,name)
