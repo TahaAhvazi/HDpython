@@ -22,10 +22,10 @@ while True:
         if UserChoice == 1:
             print(addition(numbera, numberb))
         elif UserChoice == 2 :
-            item(numbera, numberb)
+             print(item(numbera, numberb))
         elif UserChoice == 3 :
-            zarb(numbera, numberb)
+            print(zarb(numbera, numberb))
         elif UserChoice == 4 :
-            division(numbera, numberb)
+            print(division(numbera, numberb))
         elif UserChoice == 5 :
-            power(numbera, numberb)              
+            print(power(numbera, numberb))              
