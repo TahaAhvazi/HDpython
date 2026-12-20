@@ -1,6 +1,6 @@
 # Inital file for learning gitHub 
 def power(a,b):
-    c=a^b
+    c=a**b
     if a==0:
         c=0
         return c
