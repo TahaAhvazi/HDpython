@@ -30,3 +30,6 @@ while True:
         elif UserChoice == 5 :
             print(power(numbera, numberb))              
 lllllllllll
+kkkkkkk
+l=input
+nnnnnnnnnnnooooo
